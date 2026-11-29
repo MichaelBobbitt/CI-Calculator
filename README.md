@@ -33,3 +33,68 @@ You can issue a ticket in GitHub: https://github.com/tehmaze/ipcalc/issues
 
 [![Build Status](https://travis-ci.org/tehmaze/ipcalc.svg?branch=master)](https://travis-ci.org/tehmaze/ipcalc)
 [![Code Health](https://landscape.io/github/tehmaze/ipcalc/master/landscape.svg)](https://landscape.io/github/tehmaze/ipcalc/master)
+
+# Calculator CI Pipeline
+
+## Student Information
+
+- Student: Michael Bobbitt
+- Course: Software Engineering I
+- Term: Fall 2026
+- Assignment: Question 1
+
+## Project Description
+
+This project demonstrates Continuous Integration
+using GitHub Actions and a Python calculator.
+
+## Calculator Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Division-by-zero exception handling
+
+## Run the Application
+
+```bash
+python calculator.py
+```
+
+## Build the Application
+
+```bash
+python -m compileall calculator.py test_calculator.py
+```
+
+## Run Automated Tests
+
+```bash
+python -m unittest test_calculator -v
+```
+
+## Continuous Integration Workflow
+
+The GitHub Actions workflow performs the following:
+
+1. Checks out the repository.
+2. Installs Python 3.12.
+3. Verifies the Python installation.
+4. Compiles the application.
+5. Executes the calculator.
+6. Runs five automated unit tests.
+
+## Defect Demonstration
+
+A deliberate defect is introduced into the addition
+function to demonstrate automated defect detection.
+
+The defect is repaired after the failed pipeline
+execution has been documented.
+
+## Conclusion
+
+Continuous Integration automatically validates
+software changes and helps prevent defective
+code from being integrated into the application.

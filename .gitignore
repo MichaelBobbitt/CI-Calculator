@@ -3,3 +3,25 @@ doc/build/
 build/
 dist/
 MANIFEST
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Development environments
+.vscode/
+.idea/
+
+# Testing files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
